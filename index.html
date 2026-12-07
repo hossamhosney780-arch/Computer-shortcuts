@@ -21,6 +21,7 @@ h2{color:#00ff88;margin-top:25px;border-bottom:1px solid #222;padding-bottom:5px
 .card{background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}
 .card b{color:inherit} .card span{color:#aaa;font-size:12px}
 kbd{background:#00ff88;color:#000;padding:6px 10px;border-radius:8px;font-weight:bold;white-space:nowrap;cursor:pointer;font-size:13px}
+footer {text-aling:center; color:#00ff88}
 </style>
 </head>
 <body>
@@ -65,5 +66,13 @@ function toggleMode(){ document.body.classList.toggle('light'); document.getElem
 function shareSite(){ let url=location.href; if(navigator.share){ navigator.share({title:'كل اختصارات الكمبيوتر',url:url}) } else { navigator.clipboard.writeText(url); alert('تم نسخ لينك الموقع ✅ ابعته لأصحابك') } }
 document.getElementById('search').addEventListener('input',render); render();
 </script>
+ <footer>
+  <p>
+   تم انشاء هذا الموقع بواسطه Abdelrahman
+  </p>
+  <p>
+   بتاريخ 6/12/2026
+  </p>
+ </footer>
 </body>
 </html>
