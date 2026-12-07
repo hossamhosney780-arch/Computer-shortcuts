@@ -2,243 +2,68 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABDO HOSNEY | مواقع للمحلات</title>
-<meta name="description" content="بعمل مواقع سريعة لأي محل أو مشروع. موقعك يجهز في يومين وبسعر ثابت، وتستقبل طلبات العملاء على واتساب.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كل اختصارات الكمبيوتر</title>
 <style>
-:root{
-  --bg:#0b1f1e; --bg2:#102a28; --card:#143432; --line:#24504c;
-  --text:#f2f5f4; --muted:#9db4b1; --accent:#ffb020; --accent-ink:#2a1c00; --wa:#25D366;
-  --r-lg:22px; --r-md:14px;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.8;font-size:17px;-webkit-text-size-adjust:100%}
-h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.35}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-h2{font-size:clamp(26px,5vw,36px);margin-bottom:10px}
-.sub{color:var(--muted);margin-bottom:34px;max-width:560px}
-
-
-/* fixed top bar */
-body{padding-top:64px}
-html{scroll-padding-top:70px}
-.topbar{position:fixed;top:0;right:0;left:0;z-index:50;height:64px;background:rgba(11,31,30,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topbar .wrap{height:100%;display:flex;align-items:center;gap:14px}
-.logo{font-family:"Readex Pro",sans-serif;font-weight:700;font-style:italic;font-size:22px;letter-spacing:.5px;text-decoration:none;direction:ltr;color:var(--text)}
-.wa-mini{display:inline-flex;align-items:center;gap:6px;background:var(--wa);color:#04210f;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#04210f;padding:15px 28px;border-radius:999px;font-size:18px;font-weight:600;text-decoration:none;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn.alt{background:transparent;color:var(--text);border:1.5px solid var(--line)}
-
-/* hero */
-.hero{padding:72px 0 56px;background:radial-gradient(900px 400px at 85% -10%,#1d4a45 0%,transparent 70%)}
-.hero h1{font-size:clamp(34px,8vw,64px);max-width:760px;margin-bottom:18px}
-.hero p{color:var(--muted);font-size:clamp(17px,3.5vw,21px);max-width:620px;margin-bottom:28px}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;color:var(--muted);font-size:15px}
-.facts b{color:var(--text)}
-
-/* steps */
-.steps{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
-.step{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;position:relative}
-.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700;font-family:"Readex Pro",sans-serif;margin-bottom:14px}
-.step h3{font-size:20px;margin-bottom:6px}
-.step p{color:var(--muted);font-size:16px}
-
-/* work */
-.work{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.card{background:var(--card);border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line)}
-.card img{display:block;width:100%;height:210px;object-fit:cover;background:var(--bg2)}
-.card div{padding:20px}
-.card h3{font-size:20px;margin-bottom:6px}
-.card p{color:var(--muted);font-size:16px}
-
-/* prices */
-.prices{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:stretch}
-.plan{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px 24px;display:flex;flex-direction:column}
-.plan.best{background:var(--card);border:2px solid var(--accent)}
-.plan .tag{align-self:flex-start;background:var(--accent);color:var(--accent-ink);font-size:14px;font-weight:600;padding:2px 12px;border-radius:999px;margin-bottom:10px}
-.plan h3{font-size:22px}
-.price{font-family:"Readex Pro",sans-serif;font-size:40px;font-weight:700;color:var(--accent);margin:8px 0 14px}
-.price small{font-size:16px;color:var(--muted);font-weight:500}
-.plan ul{list-style:none;color:var(--muted);font-size:16px;margin-bottom:22px;flex:1}
-.plan li{padding:5px 0 5px 0}
-.plan li::before{content:"✓";color:var(--accent);margin-left:8px;font-weight:700}
-.plan .btn{justify-content:center;font-size:16px;padding:12px 20px}
-
-/* reviews */
-.reviews{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.review{background:var(--bg2);border-right:4px solid var(--accent);border-radius:var(--r-md);padding:22px}
-.review p{margin-bottom:12px}
-.review span{color:var(--muted);font-size:15px}
-
-/* faq */
-.faq{max-width:720px}
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--accent);font-size:24px;line-height:1}
-details[open] summary::after{content:"−"}
-details p{color:var(--muted);margin-top:10px}
-
-/* final cta */
-.final{text-align:center;background:var(--bg2);border-top:1px solid var(--line)}
-.final h2{margin-bottom:12px}
-.final p{color:var(--muted);margin:0 auto 26px;max-width:480px}
-
-footer{padding:26px 20px;text-align:center;color:var(--muted);font-size:15px;background:#071514}
-
-
-@media (max-width:600px){
-  section{padding:48px 0}
-  .btn{width:100%;justify-content:center}
-  .hero .actions{flex-direction:column}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-  
+*{box-sizing:border-box} body{font-family:Tahoma;background:#0f0f0f;color:#fff;padding:15px;margin:0;transition:.3s}
+body.light{background:#f5f5f5;color:#111}
+body.light .card,body.light .tabs button,body.light #search{background:#fff;color:#111;border-color:#ddd}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.top button{border:none;padding:10px 15px;border-radius:20px;cursor:pointer;font-weight:bold}
+#modeBtn{background:#fff;color:#000} #shareBtn{background:#00ff88;color:#000}
+h1{text-align:center;color:#00ff88;margin:10px 0 5px} p{text-align:center;color:#aaa} body.light p{color:#666}
+#count{text-align:center;background:#1e1e1e;padding:10px;border-radius:12px;margin:10px 0} body.light #count{background:#e9e9e9}
+#search{width:100%;padding:15px;border-radius:12px;border:1px solid #333;background:#1e1e1e;color:#fff;font-size:16px;margin:10px 0;position:sticky;top:5px;z-index:10}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:15px}
+.tabs button{background:#1e1e1e;color:#fff;border:1px solid #333;padding:10px 14px;border-radius:20px;cursor:pointer}
+.tabs button.active{background:#00ff88;color:#000;font-weight:bold}
+h2{color:#00ff88;margin-top:25px;border-bottom:1px solid #222;padding-bottom:5px}
+.card{background:#1a1a1a;border:1px solid #333;border-radius:12px;padding:12px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}
+.card b{color:inherit} .card span{color:#aaa;font-size:12px}
+kbd{background:#00ff88;color:#000;padding:6px 10px;border-radius:8px;font-weight:bold;white-space:nowrap;cursor:pointer;font-size:13px}
 </style>
 </head>
 <body>
-
-<div class="topbar">
-  <div class="wrap">
-    <a class="logo" href="#">ABDO HOSNEY</a>
-    <a class="wa-mini" href="https://wa.me/201123699541?text=عايز%20موقع%20لمحلي">واتساب</a>
-  </div>
+<div class="top">
+<button id="modeBtn" onclick="toggleMode()">☀️ وضع فاتح</button>
+<button id="shareBtn" onclick="shareSite()">🔗 شير الموقع</button>
 </div>
 
-<header class="hero">
-  <div class="wrap">
-    <h1>موقع لمحلك يجهز في يومين، ويجيبلك عملاء من السوشيال ميديا</h1>
-   <p>بعمل مواقع سريعة وشكلها شيك لأي محل أو مشروع. تحط لينك الموقع في صفحتك على انستجرام وتيك توك وفيسبوك، والعميل يطلب منك على واتساب مباشرة.</p>
-    <div class="actions">
-      <a class="btn" href="https://wa.me/201123699541?text=عايز%20موقع%20لمحلي">اطلب موقعك على واتساب</a>
-      <a class="btn alt" href="#prices">شوف الأسعار</a>
-    </div>
-    <div class="facts">
-      <span><b>يومين</b> للتسليم</span>
-      <span><b>سعر ثابت</b> بدون مفاجآت</span>
-      <span><b>دعم</b> بعد التسليم</span>
-    </div>
-  </div>
-</header>
+<h1>⌨️ كل اختصارات الكمبيوتر</h1>
+<p>اكتب في البحث - دوس على الاختصار لنسخه</p>
+<div id="count">📊 فيه <b id="countNum"></b> اختصار في الموقع</div>
 
-<section>
-  <div class="wrap">
-    <h2>إزاي نشتغل مع بعض؟</h2>
-    <p class="sub">ثلاث خطوات بسيطة، ومن غير تعقيد.</p>
-    <div class="steps">
-      <div class="step"><h3>تكلمني على واتساب</h3><p>تقولي نشاطك وإيه اللي عايز تعرضه، وأرد عليك بالسعر المناسب.</p></div>
-      <div class="step"><h3>أجهز الموقع</h3><p>أصمم الموقع بصورك ومنتجاتك وأوريهولك قبل ما ينزل.</p></div>
-      <div class="step"><h3>تستلمه وتشغله</h3><p>الموقع يشتغل في يومين، وأعلمك تدير محتواه بنفسك.</p></div>
-    </div>
-  </div>
-</section>
+<input id="search" placeholder="🔍 دور هنا... قص / CapCut / ببجي / GTA...">
+<div class="tabs" id="tabs"></div>
+<div id="list"></div>
 
-<section style="background:var(--bg2)">
-  <div class="wrap">
-    <h2>شغلي السابق</h2>
-    <p class="sub">نماذج من مواقع اتعملت لمحلات حقيقية.</p>
-    <div class="work">
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=700" alt="موقع متجر ملابس" loading="lazy">
-        <div><h3>متجر ملابس: AHMED STORE</h3><p>متجر كامل بسلة مشتريات وطلب على واتساب. صاحب المحل بقى يبيع وهو في البيت.</p></div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="موقع مطعم" loading="lazy">
-        <div><h3>موقع مطعم: مطعم الشيف</h3><p>منيو أونلاين بصور الأكل، وزرار لحجز ترابيزة أو طلب دليفري في ثانية.</p></div>
-      </article>
-      <article class="card">
-        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700" alt="موقع صالون" loading="lazy">
-        <div><h3>موقع صالون: صالون ستايل</h3><p>صفحة تعريفية بصور شغل الصالون، وحجز مواعيد على واتساب من غير مكالمات.</p></div>
-      </article>
-    </div>
-  </div>
-</section>
-<section id="prices">
-  <div class="wrap">
-    <h2>الأسعار واضحة</h2>
-    <p class="sub">السعر اللي بتتفق عليه هو اللي بتدفعه.</p>
-    <div class="prices">
-      <div class="plan">
-        <h3>صفحة تعريفية</h3>
-        <div class="price">500 <small>جنيه</small></div>
-        <ul>
-          <li>صفحة واحدة تعرّف بمحلك</li>
-          <li>زرار واتساب</li>
-          <li>صور شغلك</li>
-        </ul>
-        <a class="btn alt" href="https://wa.me/201123699541?text=عايز%20صفحة%20تعريفية">اختار الباقة</a>
-      </div>
-      <div class="plan best">
-        <span class="tag">الأكثر طلبًا</span>
-        <h3>متجر صغير</h3>
-        <div class="price">1500 <small>جنيه</small></div>
-        <ul>
-          <li>متجر كامل بالمنتجات</li>
-          <li>سلة مشتريات</li>
-          <li>الطلب يوصلك على واتساب</li>
-        </ul>
-        <a class="btn" href="https://wa.me/201123699541?text=عايز%20متجر%20صغير">اختار الباقة</a>
-      </div>
-      <div class="plan">
-        <h3>موقع كامل</h3>
-        <div class="price">3000 <small>جنيه</small></div>
-        <ul>
-          <li>موقع احترافي بصفحات كتير</li>
-          <li>ربط مع جوجل</li>
-          <li>دعم شهر مجاني</li>
-        </ul>
-        <a class="btn alt" href="https://wa.me/201123699541?text=عايز%20موقع%20كامل">اختار الباقة</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- مهم: دي آراء مثال. بدّلها بآراء عملائك الحقيقيين قبل النشر -->
-<section style="background:var(--bg2)">
-  <div class="wrap">
-    <h2>اللي قالوه عني</h2>
-    <p class="sub">آراء من أصحاب محلات اشتغلت معاهم.</p>
-    <div class="reviews">
-      <div class="review"><p>الموقع خلص في يومين زي ما اتفقنا، وأول أسبوع جالي طلبات من انستجرام.</p><span>صاحب متجر ملابس</span></div>
-      <div class="review"><p>المنيو بقى أونلاين والزباين بتحجز من الموبايل. الشغل اتنظم جدًا.</p><span>صاحب مطعم</span></div>
-      <div class="review"><p>السعر كان واضح من أول يوم، وعبده فضل يرد عليا بعد التسليم.</p><span>صاحبة صالون</span></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>أسئلة شائعة</h2>
-    <div class="faq">
-      <deta<ils><summary>الموقع هياخد قد إيه عشان يخلص؟</summary><p>في الغالب يومين من وقت ما تبعتلي صورك ومعلومات محلك.</p></details>
-      <details><summary>هل أقدر أعدّل على الموقع بعد التسليم؟</summary><p>أيوه. بعلمك تغيّر الأسعار والصور بنفسك، وأنا موجود لو احتجت مساعدة.</p></details>
-      <details><summary>هل في مصاريف تانية غير السعر المتفق عليه؟</summary><p>السعر ثابت وبتتفق عليه قبل ما أبدأ. أي مصاريف زي الدومين بقولك عليها من الأول.</p></details>
-      <details><summary>العملاء هيطلبوا إزاي؟</summary><p>بيدوسوا على زرار واتساب في الموقع، والطلب بيوصلك جاهز على موبايلك.</p></details>
-    </div>
-  </div>
-/section>
-
-<section class="final">
-  <div class="wrap">
-    <h2>جاهز تبدأ؟</h2>
-    <p>ابعتلي رسالة على واتساب وقولي نشاطك، وهرد عليك بالتفاصيل والسعر.</p>
-    <a class="btn" href="https://wa.me/201123699541?text=عايز%20موقع%20لمحلي">كلمني على واتساب</a>
-  </div>
-</section>
-
-<footer>© 2026 ABDO HOSNEY. كل الحقوق محفوظة.</footer>
-
-
+<script>
+let cats=[
+{id:'all',name:'الكل'}, {id:'win',name:'🪟 ويندوز'}, {id:'vs',name:'💻 VS Code'}, {id:'browser',name:'🌐 المتصفح'}, {id:'word',name:'📝 Word'}, {id:'excel',name:'📊 Excel'}, {id:'ppt',name:'📽️ PowerPoint'}, {id:'ps',name:'🎨 Photoshop'}, {id:'capcut',name:'✂️ CapCut'}, {id:'canva',name:'🖌️ Canva'}, {id:'yt',name:'▶️ يوتيوب'}, {id:'social',name:'💬 واتساب وتليجرام'}, {id:'games',name:'🎮 ألعاب'}, {id:'extra',name:'⚡ تانية'},
+];
+let data=[
+ {c:'win',k:'Ctrl + C',d:'نسخ'}, {c:'win',k:'Ctrl + X',d:'قص'}, {c:'win',k:'Ctrl + V',d:'لصق'}, {c:'win',k:'Ctrl + Shift + V',d:'لصق من غير تنسيق'}, {c:'win',k:'Ctrl + Z',d:'تراجع'}, {c:'win',k:'Ctrl + Y',d:'إعادة'}, {c:'win',k:'Ctrl + A',d:'تحديد الكل'}, {c:'win',k:'Ctrl + S',d:'حفظ'}, {c:'win',k:'Win + D',d:'سطح المكتب'}, {c:'win',k:'Win + E',d:'ملفاتي'}, {c:'win',k:'Win + L',d:'قفل الجهاز'}, {c:'win',k:'Win + Shift + S',d:'تصوير جزء'}, {c:'win',k:'Win + V',d:'تاريخ الحافظة'}, {c:'win',k:'Win + .',d:'الإيموجي 😀'}, {c:'win',k:'Win + Left / Right',d:'تقسيم الشاشة'}, {c:'win',k:'Ctrl + Shift + Esc',d:'مدير المهام'}, {c:'win',k:'Alt + F4',d:'إغلاق البرنامج'}, {c:'win',k:'Win + G',d:'تسجيل شاشة'}, {c:'win',k:'Win + P',d:'شاشة تانية'},
+ {c:'vs',k:'Ctrl + Shift + P',d:'قائمة الأوامر'}, {c:'vs',k:'Ctrl + P',d:'فتح ملف بسرعة'}, {c:'vs',k:'Ctrl + `',d:'التيرمينال'}, {c:'vs',k:'Ctrl + B',d:'الشريط الجانبي'}, {c:'vs',k:'Ctrl + Shift + F',d:'بحث في المشروع'}, {c:'vs',k:'Ctrl + /',d:'تعليق سطر'}, {c:'vs',k:'Shift + Alt + A',d:'تعليق أكتر من سطر'}, {c:'vs',k:'Alt + Up / Down',d:'نقل السطر'}, {c:'vs',k:'Shift + Alt + Up / Down',d:'نسخ السطر'}, {c:'vs',k:'Ctrl + D',d:'تحديد نفس الكلمة'}, {c:'vs',k:'Ctrl + Shift + K',d:'حذف السطر'}, {c:'vs',k:'Shift + Alt + F',d:'تنسيق الكود'}, {c:'vs',k:'Ctrl + Space',d:'إكمال تلقائي'}, {c:'vs',k:'F12',d:'اذهب لتعريف الدالة'}, {c:'vs',k:'Ctrl + K Z',d:'وضع Zen'},
+ {c:'browser',k:'Ctrl + T',d:'تبويب جديد'}, {c:'browser',k:'Ctrl + W',d:'قفل التبويب'}, {c:'browser',k:'Ctrl + Shift + T',d:'استرجاع التبويب'}, {c:'browser',k:'Ctrl + Shift + N',d:'وضع خفي'}, {c:'browser',k:'Ctrl + L',d:'شريط العنوان'}, {c:'browser',k:'Ctrl + D',d:'مفضلة'}, {c:'browser',k:'Ctrl + H',d:'السجل'}, {c:'browser',k:'Ctrl + Shift + I',d:'أدوات المطور'},
+ {c:'word',k:'Ctrl + B',d:'عريض'}, {c:'word',k:'Ctrl + I',d:'مائل'}, {c:'word',k:'Ctrl + U',d:'تحته خط'}, {c:'word',k:'Ctrl + E',d:'توسيط'}, {c:'word',k:'Ctrl + K',d:'إدراج لينك'}, {c:'word',k:'Ctrl + Enter',d:'صفحة جديدة'}, {c:'word',k:'F7',d:'تدقيق إملائي'},
+ {c:'excel',k:'Ctrl + Shift + $',d:'تنسيق عملة'}, {c:'excel',k:'Ctrl + Shift + %',d:'نسبة'}, {c:'excel',k:'Ctrl + ;',d:'تاريخ اليوم'}, {c:'excel',k:'F2',d:'تعديل الخلية'}, {c:'excel',k:'Alt + Enter',d:'سطر جديد جوه الخلية'}, {c:'excel',k:'Ctrl + Shift + L',d:'فلتر'}, {c:'excel',k:'F4',d:'تثبيت $'},
+ {c:'ppt',k:'F5',d:'بدء العرض من الأول'}, {c:'ppt',k:'Shift + F5',d:'من الشريحة الحالية'}, {c:'ppt',k:'Esc',d:'إنهاء العرض'}, {c:'ppt',k:'Ctrl + M',d:'شريحة جديدة'}, {c:'ppt',k:'B',d:'شاشة سوداء أثناء العرض'}, {c:'ppt',k:'W',d:'شاشة بيضاء'},
+ {c:'ps',k:'Ctrl + T',d:'تحويل حر'}, {c:'ps',k:'Ctrl + J',d:'نسخ الطبقة'}, {c:'ps',k:'Ctrl + E',d:'دمج الطبقات'}, {c:'ps',k:'B',d:'الفرشاة'}, {c:'ps',k:'V',d:'التحريك'}, {c:'ps',k:'C',d:'القص'}, {c:'ps',k:'T',d:'الكتابة'}, {c:'ps',k:'Space',d:'تحريك الصورة'}, {c:'ps',k:'[ / ]',d:'حجم الفرشاة'},
+ {c:'capcut',k:'Space',d:'تشغيل / إيقاف'}, {c:'capcut',k:'Ctrl + B',d:'قص الفيديو'}, {c:'capcut',k:'S',d:'تقسيم Split'}, {c:'capcut',k:'Q / W',d:'قص من البداية / النهاية'}, {c:'capcut',k:'Ctrl + + / -',d:'تكبير التايم لاين'}, {c:'capcut',k:'Ctrl + E',d:'تصدير Export'}, {c:'capcut',k:'T',d:'إضافة نص'}, {c:'capcut',k:'M',d:'كتم الصوت'},
+ {c:'canva',k:'Ctrl + D',d:'نسخ العنصر'}, {c:'canva',k:'Ctrl + G',d:'تجميع'}, {c:'canva',k:'Ctrl + Shift + G',d:'فك التجميع'}, {c:'canva',k:'T',d:'إضافة نص'}, {c:'canva',k:'R',d:'مربع'}, {c:'canva',k:'C',d:'دائرة'}, {c:'canva',k:'Alt + Drag',d:'نسخ بالسحب'}, {c:'canva',k:'Ctrl + Enter',d:'صفحة جديدة'},
+ {c:'yt',k:'Space / K',d:'تشغيل / إيقاف'}, {c:'yt',k:'J',d:'رجوع 10 ث'}, {c:'yt',k:'L',d:'تقديم 10 ث'}, {c:'yt',k:'M',d:'كتم'}, {c:'yt',k:'F',d:'ملء الشاشة'}, {c:'yt',k:'C',d:'الترجمة'}, {c:'yt',k:'> / <',d:'سرعة'},
+ {c:'social',k:'Ctrl + N',d:'محادثة جديدة واتساب'}, {c:'social',k:'Ctrl + E',d:'أرشفة'}, {c:'social',k:'Ctrl + Shift + M',d:'كتم'}, {c:'social',k:'Ctrl + K',d:'بحث تليجرام'},
+ {c:'games',k:'W A S D',d:'التحرك'}, {c:'games',k:'Shift',d:'الجري'}, {c:'games',k:'Space',d:'القفز'}, {c:'games',k:'R',d:'إعادة تعبئة'}, {c:'games',k:'F',d:'التفاعل / الركوب'}, {c:'games',k:'Q / E',d:'الميل - ببجي'}, {c:'games',k:'Tab',d:'الشنطة - ببجي'}, {c:'games',k:'M',d:'الخريطة'}, {c:'games',k:'W + Shift',d:'الجري - GTA'}, {c:'games',k:'H',d:'كلاكس - GTA'},
+ {c:'extra',k:'Win + Shift + S',d:'قص صورة'}, {c:'extra',k:'Win + G',d:'تسجيل شاشة'}, {c:'extra',k:'Ctrl + Alt + T',d:'تيرمينال لينكس'}, {c:'extra',k:'Command + Space',d:'بحث ماك'},
+];
+document.getElementById('countNum').innerText=data.length;
+let tabsEl=document.getElementById('tabs'); let list=document.getElementById('list'); let current='all';
+cats.forEach(c=>{ let b=document.createElement('button'); b.innerText=c.name; if(c.id=='all') b.classList.add('active'); b.onclick=()=>{ document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('active')); b.classList.add('active'); current=c.id; render(); }; tabsEl.appendChild(b); });
+function render(){ let q=document.getElementById('search').value; list.innerHTML=''; let groups={}; data.forEach(i=>{ if(current!=='all'&&i.c!==current) return; if(q&&!i.d.includes(q)&&!i.k.toLowerCase().includes(q.toLowerCase())) return; if(!groups[i.c]) groups[i.c]=[]; groups[i.c].push(i); }); cats.forEach(cat=>{ if(!groups[cat.id]) return; list.innerHTML+=`<h2>${cat.name}</h2>`; groups[cat.id].forEach(i=>{ list.innerHTML+=`<div class="card"><div><b>${i.d}</b><br><span>دوس للنسخ</span></div><kbd onclick="copyT('${i.k}',this)">${i.k}</kbd></div>` }) }); if(list.innerHTML=='') list.innerHTML='<p>مفيش نتيجة 😢</p>'; }
+function copyT(t,el){ navigator.clipboard.writeText(t); el.innerText='تم ✅'; setTimeout(()=>el.innerText=t,1000) }
+function toggleMode(){ document.body.classList.toggle('light'); document.getElementById('modeBtn').innerText=document.body.classList.contains('light')?'🌙 وضع ليلي':'☀️ وضع فاتح' }
+function shareSite(){ let url=location.href; if(navigator.share){ navigator.share({title:'كل اختصارات الكمبيوتر',url:url}) } else { navigator.clipboard.writeText(url); alert('تم نسخ لينك الموقع ✅ ابعته لأصحابك') } }
+document.getElementById('search').addEventListener('input',render); render();
+</script>
 </body>
-      </html>
+</html>
